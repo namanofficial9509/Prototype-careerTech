@@ -1,0 +1,5 @@
+{
+  "name": "CareerAI",
+  "description": "An AI-powered career ecosystem for students and professionals to analyze resumes, build roadmaps, and get mentorship.",
+  "requestFramePermissions": ["microphone"]
+}
